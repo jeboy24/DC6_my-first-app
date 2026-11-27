@@ -43,7 +43,7 @@ export default function RootLayout({
 
         {/* Footer */}
         <footer className="bg-gray-900 p-6 text-center text-white">
-          <p>© 2026 My Personal Site. All rights reserved.</p>
+              <p>© 2026 James Aaron Asur. All rights reserved.</p>
         </footer>
 
       </body>
