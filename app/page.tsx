@@ -3,23 +3,27 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="p-8">
-      <h1 className="text-3xl font-bold mb-4">
-        Hello, my name is James Aaron Asur!
-      </h1>
+    <main className="min-h-screen bg-gray-50 px-8 py-16">
+      <div className="mx-auto max-w-3xl">
+        <p className="mb-3 font-semibold text-blue-600">
+          WELCOME TO MY PERSONAL WEBSITE
+        </p>
 
-      <p className="text-gray-700 mb-4">
-        I am a student who enjoys learning about
-        technology and web development.
-        I want to improve my skills in creating websites.
-      </p>
+        <h1 className="mb-6 text-5xl font-bold text-gray-900">
+          Hello, I'm James Aaron S. Asur!
+        </h1>
 
-      <Link
-        href="/projects"
-        className="text-blue-600 underline"
-      >
-        See my projects
-      </Link>
+        <p className="mb-8 text-lg leading-8 text-gray-600">
+          I am a student passionate about technology, and web development.
+        </p>
+
+        <Link
+          href="/projects"
+          className="inline-block rounded-lg bg-blue-700 px-6 py-3 font-semibold text-white hover:bg-blue-800"
+        >
+          See My Projects →
+        </Link>
+      </div>
     </main>
   );
 }
