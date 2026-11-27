@@ -1,19 +1,17 @@
 
 export default function AboutPage() {
   return (
-    <main className="p-8">
-      <h1 className="text-3xl font-bold mb-4">
-        About Me
-      </h1>
+    <main className="min-h-screen bg-gray-50 p-8">
+      <div className="mx-auto max-w-3xl">
+        <h1 className="mb-4 text-4xl font-bold text-blue-700">
+          About Me
+        </h1>
 
-      <p className="text-gray-700">
-        Hi! My name is Your Name. I am a student
-        who is interested in technology and web development.
-      </p>
-
-      <p className="text-gray-700 mt-2">
-        I enjoy learning new skills, and improving my knowledge of programming.
-      </p>
+        <p className="text-lg leading-8 text-gray-700">
+          Hello! My name is James Aaron S. Asur. I am a student
+          learning web development using Next.js.
+        </p>
+      </div>
     </main>
   );
 }
