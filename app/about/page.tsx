@@ -8,7 +8,7 @@ export default function AboutPage() {
         </h1>
 
         <p className="text-lg leading-8 text-gray-700">
-          Hello! My name is James Aaron S. Asur. I am a student
+          Hello! My name is James Aaron Asur. I am a student
           learning web development using Next.js.
         </p>
       </div>
